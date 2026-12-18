@@ -1,0 +1,6 @@
+{
+  "name": "OpenRollClient TCG Motion & VFX Workbench",
+  "description": "Interactive 3D tabletop workbench and portable TypeScript engine for OpenRollClient TCG card animations, arc-length trajectories, and composable FlatKit toon VFX.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
